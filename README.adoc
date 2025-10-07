@@ -1,0 +1,3 @@
+= ids-dpd-githooks-enforcement
+
+This is an attempt to enforce the use of githooks for the digital delivery team. The goal is to ensure that all developers use the same hooks and that they are enforced across all environments.
